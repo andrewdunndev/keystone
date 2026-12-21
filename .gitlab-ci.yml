@@ -17,19 +17,19 @@ stages:
   - release
 
 include:
-  - component: gitlab.com/dunn.dev/pipeline/reference-check@4
+  - component: gitlab.com/dunn.dev/pipeline/reference-check@5
     inputs:
       reference_ref: main
       fail_on_violation: true
-  - component: gitlab.com/dunn.dev/pipeline/release-create@4
+  - component: gitlab.com/dunn.dev/pipeline/release-create@5
     inputs:
       package_name: keystone
       release_title: "keystone $CI_COMMIT_TAG"
       binary_job: test
-  - component: gitlab.com/dunn.dev/pipeline/github-release@4
+  - component: gitlab.com/dunn.dev/pipeline/github-release@5
     inputs:
       github_repo: andrewdunndev/keystone
-  - component: gitlab.com/dunn.dev/pipeline/cloudflare-worker@4
+  - component: gitlab.com/dunn.dev/pipeline/cloudflare-worker@5
     inputs:
       wrangler_config: site/wrangler.toml
       build_command: npm run build
