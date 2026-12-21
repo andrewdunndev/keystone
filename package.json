@@ -12,7 +12,7 @@
   "devDependencies": {
     "@dunn.dev/reference": "0.15.3",
     "@noble/curves": "2.5.1",
-    "wrangler": "4.176.1"
+    "wrangler": "4.176.2"
   },
   "engines": {
     "node": ">=22.15"
